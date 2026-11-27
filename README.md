@@ -1,58 +1,71 @@
-# 🛒 Full Stack E-commerce
+# 🛒 Vista Commerce — Full Stack E-commerce
 
 ## 📖 About the Project
 
-This project is a Full Stack e-commerce application built as part of my software engineering portfolio.
+Vista Commerce is a Full Stack e-commerce application developed as part of my software engineering portfolio.
 
-Its main goal is to apply modern web development concepts while improving my skills in frontend, backend, APIs, databases, authentication, and software architecture.
+The project aims to apply software development concepts through the creation of a scalable e-commerce platform, covering frontend development, backend architecture, REST APIs, database management, authentication, and system integration.
 
-This repository is under active development, and new features are continuously being added.
+The application is currently under active development, with its architecture being organized around Go, Python, and MySQL.
 
 > **Project Status:** 🚧 In Progress
 
 ---
 
-# 🚀 Tech Stack
+## 🚀 Tech Stack
 
-## Frontend
+### Frontend
 - React
 - TypeScript
 - Vite
 - Tailwind CSS
 - shadcn/ui
 
-## Backend
-- Python
-- Django
-- Django REST Framework
+### Backend
+- Go — Main backend and business logic
+- Python — Planned for AI features and process automation
 
-## Database
-- MySQL
+### Database
+- MySQL 8
 
-## Version Control
+### Development Tools
 - Git
 - GitHub
+- Docker — Planned
 
 ---
 
-# ✅ Current Features
+## ✅ Current Progress
 
-- Project structure
-- Responsive UI
-- Product catalog
-- Initial Django REST API
-- Product registration
-- Frontend and backend integration
-- Organized project architecture
+- Initial project structure
+- React and TypeScript frontend
+- Vite development environment
+- Responsive user interface
+- Product catalog interface
+- MySQL database schema
+- Initial Go backend project structure
 
 ---
 
-# 🚧 Features in Progress
+## 🚧 Features in Development
 
+- Go REST API
+- MySQL database connection
+- Backend and frontend integration
+- Product management
+- Category management
 - User authentication
+- JWT-based authentication
+- Shopping cart
+- Order management
+
+---
+
+## 📌 Planned Features
+
+- Python services for AI and automation
 - Google Sign-In
 - Password recovery
-- Shopping cart
 - Wishlist
 - Checkout process
 - Payment integration
@@ -60,98 +73,130 @@ This repository is under active development, and new features are continuously b
 - Inventory management
 - Order history
 - User profile
-- Deployment
+- Product image upload
+- Application deployment
 
 ---
 
-# 📌 Planned Improvements
+## 🛣️ Development Roadmap
 
-- Docker support
-- Automated testing
-- CI/CD pipeline
-- Microservices architecture
-- Monitoring and logging
-- API documentation
-- Performance optimization
+### Phase 1 — Project Foundation
+- [x] Initial project setup
+- [x] Frontend structure
+- [x] React and TypeScript configuration
+- [x] MySQL database schema
+- [ ] Complete environment configuration
+- [ ] Validate database connection
+
+### Phase 2 — Go Backend
+- [ ] Organize Go backend architecture
+- [ ] Configure environment variables
+- [ ] Establish MySQL connection
+- [ ] Implement REST API
+- [ ] Create product endpoints
+- [ ] Create category endpoints
+- [ ] Integrate Go backend with frontend
+
+### Phase 3 — Authentication and E-commerce
+- [ ] User registration and login
+- [ ] JWT authentication
+- [ ] Protected routes
+- [ ] Shopping cart
+- [ ] Checkout process
+- [ ] Order management
+- [ ] Inventory management
+
+### Phase 4 — Python and AI
+- [ ] Set up Python environment
+- [ ] Develop Python services
+- [ ] Integrate AI capabilities
+- [ ] Implement process automation
+- [ ] Integrate Python services with the main application
+
+### Phase 5 — Infrastructure and Deployment
+- [ ] Docker configuration
+- [ ] Automated testing
+- [ ] CI/CD pipeline
+- [ ] Logging and monitoring
+- [ ] API documentation
+- [ ] Performance optimization
+- [ ] Production deployment
 
 ---
 
-# 📚 What I Learned
+## 📚 What I'm Learning
 
-During the development of this project, I improved my knowledge in:
+Throughout this project, I am developing practical experience with:
 
-- React and TypeScript
-- Django REST Framework
-- REST API development
-- MySQL database design
-- Git and GitHub workflow
+- Frontend development using React and TypeScript
+- Backend development with Go
+- Python for AI and automation
+- REST API architecture
+- MySQL database design and management
+- Authentication and JWT
 - Frontend and backend integration
-- Debugging and problem solving
+- Git and GitHub workflows
+- Software architecture and problem solving
 
 ---
 
-# ⚙️ Getting Started
+## 📂 Project Structure
+
+```text
+vista-commerce/
+├── src/                  # React frontend
+├── backend/
+│   ├── go/               # Main Go backend
+│   └── python/           # Python services (planned)
+├── docs/                 # Project documentation
+├── package.json
+└── README.md
+```
+
+---
+
+## ⚙️ Getting Started
+
+### Prerequisites
+
+- Node.js and npm
+- Go
+- MySQL Server
+- Git
 
 ### Clone the repository
 
 ```bash
 git clone <repository-url>
+cd vista-commerce
 ```
 
 ### Frontend
 
 ```bash
-cd frontend
 npm install
 npm run dev
 ```
 
-### Backend
-
-```bash
-cd backend
-pip install -r requirements.txt
-python manage.py runserver
-```
+> Backend setup instructions will be added as the Go API implementation progresses.
 
 ---
 
-# 📂 Project Structure
+## 🎯 Project Goals
 
-```
-frontend/
-backend/
-docs/
-```
-
----
-
-# 🎯 Project Goals
-
-This project was created to:
-
-- Improve my Full Stack development skills
-- Practice software architecture
-- Build scalable web applications
-- Learn modern development workflows
-- Create a professional portfolio
+- Build a complete Full Stack e-commerce application.
+- Develop practical backend engineering skills.
+- Apply software architecture principles.
+- Work with multiple programming languages.
+- Build REST APIs and integrate database services.
+- Explore AI and process automation.
+- Create a professional software engineering portfolio.
 
 ---
 
-# 🔄 Roadmap
+## 🔄 Project Status
 
-- [x] Initial project setup
-- [x] Product management
-- [x] Frontend structure
-- [ ] User authentication
-- [ ] Shopping cart
-- [ ] Payment system
-- [ ] Admin dashboard
-- [ ] Docker
-- [ ] CI/CD
-- [ ] Production deployment
-
----
+This project is continuously evolving. Features, architecture, and documentation will be updated as development progresses.
 
 # 👨‍💻 Author
 
